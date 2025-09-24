@@ -8,7 +8,7 @@ import {
 import { Client, TextChannel } from 'discord.js';
 import { Server } from 'ws';
 
-@WebSocketGateway()
+@WebSocketGateway({ cors: { origin: '*' }, path: '/ws' })
 @Injectable()
 export class WebSocket {
   @WebSocketServer()
